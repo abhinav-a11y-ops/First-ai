@@ -1,0 +1,3 @@
+## 2026-05-19 - Accessibility Best Practices for Emojis and Forms
+**Learning:** Decorative emojis should be hidden from screen readers using `aria-hidden="true"`, but emojis that contribute to the meaning of a sentence (like a heart in "Made with ❤️") should be treated as images with `role="img"` and an appropriate `aria-label`. Additionally, while `aria-label` provides an accessible name, visible `<label>` elements offer superior UX by providing a persistent reference for the input.
+**Action:** Always evaluate the semantic role of an emoji before choosing between `aria-hidden` and `role="img"`. Prioritize visible `<label>` elements over `aria-label` for form inputs whenever possible.
