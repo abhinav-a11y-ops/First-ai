@@ -1,0 +1,3 @@
+## 2025-05-14 - Accessible Form Labels and Emoji Patterns
+**Learning:** Form inputs must have explicit, visible `<label>` elements. Placeholders are not a substitute for labels as they disappear when the user starts typing and are often not announced by screen readers in the same way. Additionally, emojis should be explicitly handled for accessibility: decorative ones should be hidden with `aria-hidden="true"`, while meaningful ones should use `role="img"` and an `aria-label`.
+**Action:** Always provide visible `<label>` elements for form fields, linked via `id`/`for` attributes. Wrap decorative emojis in `<span aria-hidden="true">` and meaningful emojis in `<span role="img" aria-label="...">`.
