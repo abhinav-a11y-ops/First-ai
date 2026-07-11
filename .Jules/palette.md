@@ -1,0 +1,3 @@
+## 2026-07-11 - Semantic Labels and Emoji Accessibility in Unstyled Environments
+**Learning:** In unstyled or minimal CSS environments, the importance of semantic HTML (like <label> for inputs) is magnified. Not only does it provide essential accessibility for screen readers, but it also provides structure and usability that might otherwise be missing. Additionally, decorative emojis can clutter the screen reader experience if not explicitly hidden.
+**Action:** Always ensure form inputs have associated <label> elements, especially when CSS is absent, and wrap decorative emojis in <span aria-hidden="true"> while giving meaningful ones role="img" and aria-label.
